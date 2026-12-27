@@ -24,7 +24,7 @@ Composes an Amazon EventBridge rule and its target into a single, event-driven b
 
 ```hcl
 module "event_rule" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-eventbridge-rule-target-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-eventbridge-rule-target-aws.git?ref=v1.1.1"
 
   namespace   = "psp"
   environment = "prod"
@@ -57,8 +57,8 @@ No providers.
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_rule"></a> [rule](#module\_rule) | git::https://github.com/PlatformStackPulse/tf-atom-eventbridge-rule-aws.git | 5e7a4a3c9bbce659af1cda9b5f8251efb5bf0520 |
-| <a name="module_target"></a> [target](#module\_target) | git::https://github.com/PlatformStackPulse/tf-atom-eventbridge-target-aws.git | f09bcda9b1efd814b65e5737f89c7510bf00bd4a |
+| <a name="module_rule"></a> [rule](#module\_rule) | git::https://github.com/PlatformStackPulse/tf-atom-eventbridge-rule-aws.git | v1.1.0 |
+| <a name="module_target"></a> [target](#module\_target) | git::https://github.com/PlatformStackPulse/tf-atom-eventbridge-target-aws.git | v1.1.0 |
 | <a name="module_this"></a> [this](#module\_this) | git::https://github.com/PlatformStackPulse/tf-label.git | v1.0.0 |
 
 ### Resources

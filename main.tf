@@ -1,6 +1,6 @@
 # Molecule: EventBridge Rule with Target
 module "rule" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-eventbridge-rule-aws.git?ref=5e7a4a3c9bbce659af1cda9b5f8251efb5bf0520"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-eventbridge-rule-aws.git?ref=v1.1.0"
 
   context             = module.this.context
   description         = var.description
@@ -11,7 +11,7 @@ module "rule" {
 }
 
 module "target" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-eventbridge-target-aws.git?ref=f09bcda9b1efd814b65e5737f89c7510bf00bd4a"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-eventbridge-target-aws.git?ref=v1.1.0"
 
   context                      = module.this.context
   rule_name                    = module.rule.name
